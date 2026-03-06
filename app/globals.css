@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+html { scroll-behavior: smooth; }
+
+body {
+  background-color: #0B0E17;
+  color: #FFFFFF;
+}
+
+::selection {
+  background-color: #00F2FF;
+  color: #0B0E17;
+}
+
+@keyframes neon-glow {
+  0%, 100% { box-shadow: 0 0 15px rgba(0, 242, 255, 0.3), 0 0 30px rgba(0, 242, 255, 0.1); }
+  50% { box-shadow: 0 0 25px rgba(0, 242, 255, 0.5), 0 0 50px rgba(0, 242, 255, 0.2); }
+}
+.neon-glow { animation: neon-glow 2s ease-in-out infinite; }
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+.float { animation: float 4s ease-in-out infinite; }
